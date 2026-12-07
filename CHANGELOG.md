@@ -1,3 +1,15 @@
+## 1.4.6 (Dec 07, 2026)
+
+IMPROVEMENTS:
+
+* Verified continued support for Apache ZooKeeper `3.10` (latest) by adding it to the CI acceptance test matrix
+* Updated README to indicate testing against ZooKeeper up to `3.10` and added a Terraform Registry downloads badge
+
+NOTES:
+
+* Updated all dependencies to latest (including `github.com/hashicorp/terraform-plugin-sdk/v2` to `2.41.1`)
+* Updated all tools in toolchain to latest (`goreleaser` `2.20.5`, `task` `3.55.0`, `snyk` `1.1310.0`)
+
 ## 1.4.5 (Nov 10, 2026)
 
 IMPROVEMENTS:

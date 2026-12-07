@@ -2,6 +2,7 @@
 
 [![Build and Test](https://github.com/tfzk/terraform-provider-zookeeper/actions/workflows/build-test.yml/badge.svg)](https://github.com/tfzk/terraform-provider-zookeeper/actions/workflows/build-test.yml)
 [![Terraform Provider ZooKeeper Documentation](https://img.shields.io/badge/terraform-%235835CC.svg?style=flat&logo=terraform&logoColor=white&label=docs&labelColor=305)](https://registry.terraform.io/providers/tfzk/zookeeper/latest/docs)
+![Terraform Provider Downloads](https://img.shields.io/terraform/provider/dt/3097)
 
 A Terraform provider for [Apache ZooKeeper](https://zookeeper.apache.org/).
 
@@ -33,7 +34,7 @@ version it implements, and Terraform:
 The provider is tested against all combinations of:
 
 * **Terraform** - versions `0.12` to `1.17`
-* **ZooKeeper** - versions `3.3` to `3.9` 
+* **ZooKeeper** - versions `3.3` to `3.10` 
 
 See the [Build and Test](https://github.com/tfzk/terraform-provider-zookeeper/blob/main/.github/workflows/build-test.yml)
 workflow for details.
